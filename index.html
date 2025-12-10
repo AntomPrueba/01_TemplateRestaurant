@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/ondas.css">
+  <link rel="stylesheet" href="./css/estilos.css">
+  <!------  GOOGLE FONTS--------->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  
+  <!--SWIPER JS CDN-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <!--<link href="dist/hamburgers.css" rel="stylesheet">-->
+  <link href="./css/hamburgers.css" rel="stylesheet">
+  
+
+
+
+  <title>Document</title>
+</head>
+<body>
+
+  <div class="cont_grilla">
+
+    <div class="grilla_header">
+      <header class="cont_header">
+        <figure class="block_logo">
+          <img src="./source/logo.png" alt="logo" style="width: 100%;height: 100%;">
+        </figure>
+
+        <div class="block_navigation" id="block_navigation">
+          <div class="block_navigation_sup">
+            <!-------------------->
+            <nav class="menu_secundario">
+              <ul class="menu_secundario_ul">
+                <li class="menu_secundario_ul_li"><a href="#" class="link"> Noticias </a></li>
+                <li class="menu_secundario_ul_li"><a href="#" class="link"> Resetas </a></li>
+                <li class="menu_secundario_ul_li"><a href="#" class="link"> Bebidas </a></li>
+              </ul>
+            </nav>
+
+            <!---------------------->
+            <div class="redes">
+              <a href="#"><i class="iconRedes fa-brands fa-square-facebook"></i></a>
+              <a href="#"><i class="iconRedes fa-brands fa-pinterest"></i></a>
+              <a href="#"><i class="iconRedes fa-brands fa-square-instagram"></i></a>
+              <a href="#"><i class="iconRedes fa-brands fa-linkedin"></i></a>
+
+            </div>
+          </div>
+
+          <nav class="block_navigation_inf">
+            <ul class="block_navigation_inf_ul">
+              <li class="block_navigation_inf_ul_li"><a href="#" class="link"> About us </a></li>
+              <li class="block_navigation_inf_ul_li"><a href="#" class="link"> Catalogo </a></li>
+              <li class="block_navigation_inf_ul_li"><a href="#" class="link"> Mapa </a></li>
+              <li class="block_navigation_inf_ul_li"><a href="#" class="link"> Contacto </a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="block_btnResponsive" >
+         <button class="hamburger hamburger--spring" type="button" id="btnResponsive">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+         </button>
+        </div>
+
+
+      </header>
+    </div>
+
+
+    <div class="grilla_slader">
+      
+    <!--------GET CODE SLADERSWIPER-------------->
+      <div class="cont_slader">
+        <div class="container_swiper" >
+          <!-- Slider main container -->
+          <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide"> 
+                <figure class="slade_imageFondo1">
+                </figure>
+
+                <div class="slade_cubierta">
+
+                </div>
+
+                <div class="slade_text">
+                  <h1 class="slade_text_h1"> Ice Cream </h1>
+                  <h2 class="slade_text_h2"> Ice Cream Break </h2>
+                </div>
+              </div>
+
+              <div class="swiper-slide"> 
+                <figure class="slade_imageFondo2">
+                </figure>
+
+                <div class="slade_cubierta">
+
+                </div>
+
+                <div class="slade_text">
+                  <h1 class="slade_text_h1"> Ice Cream </h1>
+                  <h2 class="slade_text_h2"> Ice Cream Coofee </h2>
+                </div>
+              </div>
+              
+              <div class="swiper-slide"> 
+                <figure class="slade_imageFondo3">
+
+                </figure>
+
+                <div class="slade_cubierta">
+
+                </div>
+
+                <div class="slade_text">
+                  <h1 class="slade_text_h1"> Ice Cream </h1>
+                  <h2 class="slade_text_h2"> Ice Cream Pastel </h2>
+                </div>
+              </div>
+              
+            </div>
+            <!-- If we need pagination -->
+          
+
+            <!-- If we need scrollbar -->
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+      </div>
+
+      <!--------GET CODE ONDAS-------------->
+      <div class="cont_ondas">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgb(255, 165, 180)" fill-opacity="1" d="M0,224L10.4,192C20.9,160,42,96,63,74.7C83.5,53,104,75,125,122.7C146.1,171,167,245,188,234.7C208.7,224,230,128,250,117.3C271.3,107,292,181,313,213.3C333.9,245,355,235,376,240C396.5,245,417,267,438,256C459.1,245,480,203,501,192C521.7,181,543,203,563,224C584.3,245,605,267,626,277.3C647,288,668,288,689,272C709.6,256,730,224,751,224C772.2,224,793,256,814,229.3C834.8,203,856,117,877,69.3C897.4,21,918,11,939,42.7C960,75,981,149,1002,154.7C1022.6,160,1043,96,1064,90.7C1085.2,85,1106,139,1127,165.3C1147.8,192,1169,192,1190,202.7C1210.4,213,1231,235,1252,213.3C1273,192,1294,128,1315,122.7C1335.7,117,1357,171,1377,197.3C1398.3,224,1419,224,1430,224L1440,224L1440,0L1429.6,0C1419.1,0,1398,0,1377,0C1356.5,0,1336,0,1315,0C1293.9,0,1273,0,1252,0C1231.3,0,1210,0,1190,0C1168.7,0,1148,0,1127,0C1106.1,0,1085,0,1064,0C1043.5,0,1023,0,1002,0C980.9,0,960,0,939,0C918.3,0,897,0,877,0C855.7,0,835,0,814,0C793,0,772,0,751,0C730.4,0,710,0,689,0C667.8,0,647,0,626,0C605.2,0,584,0,563,0C542.6,0,522,0,501,0C480,0,459,0,438,0C417.4,0,397,0,376,0C354.8,0,334,0,313,0C292.2,0,271,0,250,0C229.6,0,209,0,188,0C167,0,146,0,125,0C104.3,0,83,0,63,0C41.7,0,21,0,10,0L0,0Z"></path></svg>
+      </div>
+    </div>
+
+
+     <div class="grilla_section">
+      <div class="cont_sectionCards">
+        <h2 class="cont_sectionCards_h2"> " El secreto de nuestros pasteles " </h2>
+
+        <p class="cont_sectionCards_descripcion">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto ipsam porro, veniam dolores cupiditate error quasi. Reprehenderit nulla eaque dolorem quod aspernatur molestiae impedit voluptate illo culpa accusamus quibusdam voluptatem, dolore consequuntur obcaecati animi in. Nihil eveniet eaque ex eius.
+        </p>
+
+        <section class="cont_sectionCards_block" id="base_sectionCards">
+
+          <!--BLOQUE-
+          <div class="cont_sectionCards_block_target">
+            <div class="target_fondo">
+            </div>
+
+            <figure class="target_image">
+              <img src="./source/postre5.png" alt="torta" style="width: 100%; height: 100%;">
+            </figure>    
+            
+            <h2 class="target_legend"> Pasteles Artesanales </h2>
+
+          </div>
+
+        -->
+
+          <template id="template_target">
+              <!---------------->
+                <div class="cont_sectionCards_block_target" id="blockTarget">
+                  <div class="target_fondo" id="target_fondo"></div>
+
+                  <figure class="target_image">
+                    <img src="" alt="" style="width: 100%; height: 100%;" id="figureTarget">
+                  </figure>    
+                  
+                  <h2 class="target_legend" id="target_legend"> Pasteles Artesanales </h2>
+
+                </div>
+          </template>
+
+        </section>  
+      </div>
+    </div>
+
+    
+    <div class="grilla_productos">
+      <div class="cont_productos">
+
+        <!--------------------------->
+         <h2 class="cont_productosTitle"> Catalogo de pasteles </h2>
+
+        <!----------------------------> 
+         <section class="cont_productos_bloque">
+            <div class="bloqueText">
+              <h3 class="bloqueTextTitle"> Variedad de productos </h3>
+
+              <p class="bloqueTextParrafo">
+                “Cada creación está pensada para deleitar todos los gustos, desde los más clásicos hasta combinaciones innovadoras.”
+              </p>
+
+              <a href="#"><button class="bloqueTextBtn"> Ver mas...</button></a>
+            </div>
+
+             <div class="bloqueText">
+              <h3 class="bloqueTextTitle"> Calidad y detalle </h3>
+              <p class="bloqueTextParrafo">
+                “Cuidamos cada detalle para que disfrutes no solo de un postre, sino de una experiencia única en cada bocado.”
+              </p>
+
+              <a href=""><button class="bloqueTextBtn"> Ver mas...</button></a>
+
+            </div>
+
+             <div class="bloqueText">
+              <h3 class="bloqueTextTitle"> Nuestros clientes </h3>
+              <p class="bloqueTextParrafo">
+                “Porque sabemos que cada ocasión es especial, tenemos el pastel perfecto para acompañar tus momentos más importantes.”
+              </p>
+
+              <a href="#"><button class="bloqueTextBtn"> Ver mas...</button></a>
+
+            </div>
+         </section>
+
+        <!--------------------------->
+        <section class="cont_productosBlock" id="cont_productosBlock_base">
+            <!--BLOQUE----
+             <div class="cont_productosBlock_cuadro">
+              <figure class="cont_productosBlock_cuadroImg">
+                <img src="./source/6.png" alt="img1" style="width: 100%; height: 100%;">
+              </figure>
+              
+              <h2 class="cont_productosBlock_cuadroTitle"> Titulo producto </h2>
+
+              <p class="cont_productosBlock_cuadroDesc"> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore, quo?</p>
+
+              <div class="cont_productosBlock_cuadroPrecio">
+                <p class="cuadroPrecio"> 37 Bs</p>
+              </div>
+            </div>--->
+
+          <template id="templateCatalogo">
+             <!--BLOQUE------------->
+            <div class="cont_productosBlock_cuadro">
+              <figure class="cont_productosBlock_cuadroImg">
+                <img src="" alt="" style="width: 100%; height: 100%;" id="cuadroFigura">
+              </figure>
+              
+              <h2 class="cont_productosBlock_cuadroTitle" id="cuadroTitle"> Titulo producto </h2>
+
+              <p class="cont_productosBlock_cuadroDesc" id="cuadroDesc"> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore, quo?</p>
+
+              <div class="cont_productosBlock_cuadroPrecio">
+                <p class="cuadroPrecio" id="cuadroPrecio"> 37 </p><span class="dolar"> US$ </span>
+              </div>
+            </div>
+          </template>
+
+          
+        </section>
+      </div>
+
+      
+    </div>
+
+    <div class="grilla_maps">
+      <div class="contMapa">
+        <!----------------->
+        <h2 class="contMapa_title"> Visítanos en nuestra tienda </h2>
+
+        <!----------------->
+        <div class="contMaps">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15198.94605265867!2d-63.10297161340715!3d-17.757050031223205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93f1e5005e7c5fa7%3A0x234a1c2e4a4fcbc6!2sBarber%20Studio%20Daniel%20Vega!5e0!3m2!1ses-419!2sbo!4v1759090339194!5m2!1ses-419!2sbo" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+      </div>
+      
+    </div>
+
+    <div class="grilla_contacto">
+      <div class="contContacto">
+
+        <!-------------------------->
+        <h2 class="contContacto_title"> Contacto</h2>
+
+        <!------------------------------>
+        <div class="contContacto_bloque">
+          <!----------------------->          
+          <figure class="contContacto_bloqueImage">
+            
+          </figure>
+
+          <!------------------------->
+          <div class="wrap">
+            <div class="card" role="region" aria-labelledby="form-title">
+              <div class="header">
+                <div class="logo">PC</div>
+                <div>
+                  <h1 id="form-title">Pedido - Pastelería</h1>
+                  <p class="lead">Rápido y sencillo. Usa este formulario para encargos o consultas.</p>
+                </div>
+              </div>
+
+              <div id="successBox" class="success" role="alert" aria-live="polite">
+                ✅ Pedido listo para enviarse. Verifica los datos y presiona "Enviar pedido".
+              </div>
+
+              <form id="pedidoForm" novalidate>
+                <!-- Nombre -->
+                <div class="full">
+                  <label for="nombre">Nombre completo *</label>
+                  <input id="nombre" name="nombre" type="text" placeholder="Ej. María Pérez" required minlength="2" />
+                  <div class="error-msg" id="error-nombre" aria-live="polite"></div>
+                </div>
+
+                <!-- Contacto: email -->
+                <div>
+                  <label for="email">Correo electrónico</label>
+                  <input id="email" name="email" type="email" placeholder="ejemplo@mail.com" />
+                  <div class="error-msg" id="error-email" aria-live="polite"></div>
+                </div>
+
+                <!-- Contacto: teléfono -->
+                <div>
+                  <label for="telefono">Teléfono (WhatsApp)</label>
+                  <input id="telefono" name="telefono" type="tel" placeholder="+591 7 1234567" />
+                  <div class="error-msg" id="error-tel" aria-live="polite"></div>
+                  <div class="small">Al menos <strong>correo</strong> o <strong>teléfono</strong> debe ser válido.</div>
+                </div>
+
+                <!-- Producto -->
+                <div>
+                  <label for="producto">Producto *</label>
+                  <select id="producto" name="producto" required>
+                    <option value="">-- selecciona --</option>
+                    <option>Pastel de vainilla (8 porciones)</option>
+                    <option>Pastel de chocolate (8 porciones)</option>
+                    <option>Torta de frutos rojos (10 porciones)</option>
+                    <option>Cupcakes surtidos (docena)</option>
+                    <option>Bocaditos personalizados</option>
+                  </select>
+                  <div class="error-msg" id="error-producto"></div>
+                </div>
+
+                <!-- Cantidad -->
+                <div>
+                  <label for="cantidad">Cantidad *</label>
+                  <input id="cantidad" name="cantidad" type="number" min="1" value="1" required />
+                  <div class="error-msg" id="error-cantidad"></div>
+                </div>
+
+                <!-- Fecha de entrega -->
+                <div>
+                  <label for="fecha">Fecha de entrega *</label>
+                  <input id="fecha" name="fecha" type="date" required />
+                  <div class="error-msg" id="error-fecha"></div>
+                </div>
+
+                <!-- Hora (opcional) -->
+                <div>
+                  <label for="hora">Hora aproximada (opcional)</label>
+                  <input id="hora" name="hora" type="text" placeholder="Ej. 16:00" />
+                </div>
+
+                <!-- Mensaje -->
+                <div class="full">
+                  <label for="mensaje">Notas / Personalización</label>
+                  <textarea id="mensaje" name="mensaje" placeholder="Indica sabores, texto para la torta, alérgenos, etc."></textarea>
+                </div>
+
+                <div class="actions full">
+                  <button type="button" class="ghost" id="resetBtn">Borrar</button>
+                  <button type="submit" id="submitBtn">Enviar pedido</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+      
+    </div>
+
+
+    <div class="grilla_footer">
+      <div class="cont_footer">
+        <h2 class="cont_footerTitle"> CyberAgent</h2>
+
+        <nav class="cont_footerNav">
+          <ul class="cont_footerUl">
+            <li class="cont_footerLi">
+              <i class="iconLi fa-solid fa-cake-candles"></i>
+              <a href="" class="footerLink"> Pasteles </a>
+            </li>
+            <li class="cont_footerLi">
+              <i class="iconLi fa-solid fa-wine-bottle"></i>
+              <a href="" class="footerLink"> Bebidas </a>
+            </li>
+            <li class="cont_footerLi">
+              <i class="iconLi fa-brands fa-jedi-order"></i>
+              <a href="" class="footerLink"> Compras y pedidos </a>
+            </li>
+            <li class="cont_footerLi">
+              <i class="iconLi fa-solid fa-address-book"></i>
+              <a href="" class="footerLink"> Contactos </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="cont_footerRedes">
+            <a href=""><i class="iconRedes fa-brands fa-facebook"></i></a>
+            <a href=""><i class="iconRedes fa-brands fa-instagram"></i></a>
+            <a href=""><i class="iconRedes fa-brands fa-x-twitter"></i></a>
+            <a href=""><i class="iconRedes fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+     
+    
+
+   
+  
+</body>
+
+
+    <script src="https://kit.fontawesome.com/b7fb745aab.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!--SCRIPT SWIPER-->
+    <script src="./js/swiper.js"></script>
+
+
+    <!--SCRIPT PERSONALIZADO-->
+    <script src="./js/cont_section.js"></script>
+    <script src="./js/menu.js"></script>
+    <script src="./js/catalogo.js"></script>
+    <script src="./js/contacto.js"></script>
+
+</html>
